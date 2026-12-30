@@ -1,0 +1,15 @@
+{
+  "background_color": "rgb(11, 31, 58)",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "GCM-Safety-Poster-Marker",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "GCM-Poster",
+  "start_url": "/",
+  "theme_color": "#ffd400",
+  "description": "Create-Professional-daily-Safety-GCM-Posters",
+  "categories": [
+    "utilities"
+  ]
+}
